@@ -1,0 +1,147 @@
+{
+  "categories": [
+    {
+      "id": "LEAK_FLUID",
+      "name": "Fluid leak",
+      "description": "Water, oil, coolant, fuel or refrigerant visibly leaking or pooling.",
+      "visual_cues": [
+        "puddle under unit",
+        "wet residue",
+        "oil sheen",
+        "drips at seal/flange"
+      ],
+      "default_priority": "P2"
+    },
+    {
+      "id": "CORROSION",
+      "name": "Corrosion / rust",
+      "description": "Surface rust, pitting or scale on housings, pipes, fins or terminals.",
+      "visual_cues": [
+        "orange/brown staining",
+        "flaking metal",
+        "white/green terminal deposits"
+      ],
+      "default_priority": "P3"
+    },
+    {
+      "id": "OVERHEAT",
+      "name": "Overheating",
+      "description": "Component running hot; discoloration, burnt smell, high-temp alarm.",
+      "visual_cues": [
+        "discolored paint",
+        "melted insulation",
+        "scorch marks",
+        "thermal camera hotspot"
+      ],
+      "default_priority": "P2"
+    },
+    {
+      "id": "ABNORMAL_NOISE",
+      "name": "Abnormal noise / vibration",
+      "description": "Grinding, knocking, squealing, cavitation or excessive vibration.",
+      "visual_cues": [
+        "loose mounting bolts",
+        "worn coupling",
+        "cracked base"
+      ],
+      "default_priority": "P2"
+    },
+    {
+      "id": "BELT_WEAR",
+      "name": "Belt / chain wear",
+      "description": "Frayed, cracked, glazed, misaligned or slipping belts and chains.",
+      "visual_cues": [
+        "frayed edges",
+        "cracks across belt",
+        "belt tracking off pulley",
+        "black dust"
+      ],
+      "default_priority": "P3"
+    },
+    {
+      "id": "ELECTRICAL_DAMAGE",
+      "name": "Electrical damage",
+      "description": "Burnt wiring, arcing, tripped breakers, damaged insulation.",
+      "visual_cues": [
+        "blackened terminals",
+        "melted wire jacket",
+        "arc marks"
+      ],
+      "default_priority": "P1"
+    },
+    {
+      "id": "FAULT_CODE",
+      "name": "Controller fault / alarm",
+      "description": "Fault or alarm code shown on HMI, controller display or indicator LEDs.",
+      "visual_cues": [
+        "code on LCD",
+        "red alarm LED",
+        "flashing status light"
+      ],
+      "default_priority": "P2"
+    },
+    {
+      "id": "PHYSICAL_DAMAGE",
+      "name": "Physical / impact damage",
+      "description": "Dents, cracks, broken guards, bent frames from impact.",
+      "visual_cues": [
+        "dented panel",
+        "missing guard",
+        "cracked housing"
+      ],
+      "default_priority": "P3"
+    },
+    {
+      "id": "OPERATIONAL",
+      "name": "Operating / control problem",
+      "description": "Unit runs but behaves wrong: short-cycling, won't start or load, hunting, low output, setpoint not held.",
+      "visual_cues": [
+        "rapid start/stop",
+        "gauge hunting",
+        "controller alarm history"
+      ],
+      "default_priority": "P3"
+    },
+    {
+      "id": "FOULING",
+      "name": "Fouling / blockage",
+      "description": "Dirty filters, clogged coils, scale build-up, debris obstruction.",
+      "visual_cues": [
+        "dirty filter media",
+        "matted coil fins",
+        "debris in intake",
+        "scale deposits"
+      ],
+      "default_priority": "P3"
+    },
+    {
+      "id": "SAFETY_HAZARD",
+      "name": "Immediate safety hazard",
+      "description": "Condition that poses risk to people: exposed live parts, gas/fuel smell, fire, missing guarding on moving parts.",
+      "visual_cues": [
+        "smoke",
+        "open live panel",
+        "missing guard on rotating part"
+      ],
+      "default_priority": "P1"
+    }
+  ],
+  "priorities": {
+    "P1": {
+      "name": "Emergency",
+      "response_hours": 4
+    },
+    "P2": {
+      "name": "Urgent",
+      "response_hours": 24
+    },
+    "P3": {
+      "name": "Routine",
+      "response_hours": 72
+    },
+    "P4": {
+      "name": "Planned",
+      "response_hours": 336
+    }
+  }
+}

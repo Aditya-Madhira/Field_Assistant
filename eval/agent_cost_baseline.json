@@ -1,0 +1,78 @@
+{
+  "total": {
+    "input": 110189,
+    "output": 7677,
+    "cache_read": 0,
+    "cache_write": 0,
+    "llm_calls": 26,
+    "cost_usd": 0.59429
+  },
+  "scenarios": [
+    {
+      "name": "photo + typed text",
+      "passed": true,
+      "seconds": 28.9,
+      "cost_usd": 0.11482,
+      "input": 22046,
+      "output": 1332,
+      "cache_read": 0,
+      "cache_write": 0,
+      "llm_calls": 5
+    },
+    {
+      "name": "typed fault code only",
+      "passed": true,
+      "seconds": 12.7,
+      "cost_usd": 0.07714,
+      "input": 12905,
+      "output": 1276,
+      "cache_read": 0,
+      "cache_write": 0,
+      "llm_calls": 3
+    },
+    {
+      "name": "voice + photo",
+      "passed": true,
+      "seconds": 15.2,
+      "cost_usd": 0.09577,
+      "input": 17367,
+      "output": 1315,
+      "cache_read": 0,
+      "cache_write": 0,
+      "llm_calls": 4
+    },
+    {
+      "name": "unknown photo -> must ask",
+      "passed": true,
+      "seconds": 16.4,
+      "cost_usd": 0.11144,
+      "input": 21081,
+      "output": 1356,
+      "cache_read": 0,
+      "cache_write": 0,
+      "llm_calls": 5
+    },
+    {
+      "name": "safety hazard",
+      "passed": true,
+      "seconds": 19.5,
+      "cost_usd": 0.09219,
+      "input": 16933,
+      "output": 1223,
+      "cache_read": 0,
+      "cache_write": 0,
+      "llm_calls": 4
+    },
+    {
+      "name": "vague problem -> must ask",
+      "passed": true,
+      "seconds": 26.1,
+      "cost_usd": 0.10293,
+      "input": 19857,
+      "output": 1175,
+      "cache_read": 0,
+      "cache_write": 0,
+      "llm_calls": 5
+    }
+  ]
+}

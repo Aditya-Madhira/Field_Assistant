@@ -1,0 +1,162 @@
+[
+  {
+    "part_number": "AQF-SK-200",
+    "description": "Mechanical seal kit, CP-200",
+    "fits_models": [
+      "AQF-CP200"
+    ],
+    "unit_price_usd": 285.0,
+    "stock_on_hand": 20,
+    "warehouse": "Columbus-Main"
+  },
+  {
+    "part_number": "AQF-BRG-6309",
+    "description": "Bearing 6309-2Z (pair)",
+    "fits_models": [
+      "AQF-CP200"
+    ],
+    "unit_price_usd": 96.0,
+    "stock_on_hand": 0,
+    "warehouse": "Louisville-Satellite"
+  },
+  {
+    "part_number": "AQF-IMP-200-9",
+    "description": "Impeller 9 in, bronze",
+    "fits_models": [
+      "AQF-CP200"
+    ],
+    "unit_price_usd": 940.0,
+    "stock_on_hand": 8,
+    "warehouse": "Columbus-Main"
+  },
+  {
+    "part_number": "AQF-CPL-30",
+    "description": "Jaw coupling insert",
+    "fits_models": [
+      "AQF-CP200"
+    ],
+    "unit_price_usd": 42.0,
+    "stock_on_hand": 7,
+    "warehouse": "Columbus-Main"
+  },
+  {
+    "part_number": "CMP-AF-75",
+    "description": "Air filter element",
+    "fits_models": [
+      "CMP-RS75"
+    ],
+    "unit_price_usd": 68.0,
+    "stock_on_hand": 23,
+    "warehouse": "Columbus-Main"
+  },
+  {
+    "part_number": "CMP-OF-75",
+    "description": "Oil filter",
+    "fits_models": [
+      "CMP-RS75"
+    ],
+    "unit_price_usd": 54.0,
+    "stock_on_hand": 21,
+    "warehouse": "Louisville-Satellite"
+  },
+  {
+    "part_number": "CMP-SEP-75",
+    "description": "Oil separator element",
+    "fits_models": [
+      "CMP-RS75"
+    ],
+    "unit_price_usd": 310.0,
+    "stock_on_hand": 17,
+    "warehouse": "Columbus-Main"
+  },
+  {
+    "part_number": "CMP-OIL-8G",
+    "description": "Synthetic compressor oil, 8 gal",
+    "fits_models": [
+      "CMP-RS75"
+    ],
+    "unit_price_usd": 420.0,
+    "stock_on_hand": 18,
+    "warehouse": "Pittsburgh-Satellite"
+  },
+  {
+    "part_number": "CLM-FLT-2025",
+    "description": "Filter 20x25x2 MERV 8 (case of 12)",
+    "fits_models": [
+      "CLM-RTU15"
+    ],
+    "unit_price_usd": 78.0,
+    "stock_on_hand": 1,
+    "warehouse": "Columbus-Main"
+  },
+  {
+    "part_number": "CLM-BLT-A48",
+    "description": "Blower belt A48",
+    "fits_models": [
+      "CLM-RTU15"
+    ],
+    "unit_price_usd": 18.5,
+    "stock_on_hand": 2,
+    "warehouse": "Columbus-Main"
+  },
+  {
+    "part_number": "CLM-FS-01",
+    "description": "Flame sensor",
+    "fits_models": [
+      "CLM-RTU15"
+    ],
+    "unit_price_usd": 36.0,
+    "stock_on_hand": 7,
+    "warehouse": "Louisville-Satellite"
+  },
+  {
+    "part_number": "CLM-CFM-1HP",
+    "description": "Condenser fan motor 1 HP",
+    "fits_models": [
+      "CLM-RTU15"
+    ],
+    "unit_price_usd": 365.0,
+    "stock_on_hand": 19,
+    "warehouse": "Columbus-Main"
+  },
+  {
+    "part_number": "VLT-OF-500",
+    "description": "Oil filter",
+    "fits_models": [
+      "VLT-DG500"
+    ],
+    "unit_price_usd": 48.0,
+    "stock_on_hand": 17,
+    "warehouse": "Columbus-Main"
+  },
+  {
+    "part_number": "VLT-FF-500",
+    "description": "Fuel filter set",
+    "fits_models": [
+      "VLT-DG500"
+    ],
+    "unit_price_usd": 112.0,
+    "stock_on_hand": 22,
+    "warehouse": "Louisville-Satellite"
+  },
+  {
+    "part_number": "VLT-AF-500",
+    "description": "Air filter element",
+    "fits_models": [
+      "VLT-DG500"
+    ],
+    "unit_price_usd": 165.0,
+    "stock_on_hand": 22,
+    "warehouse": "Louisville-Satellite"
+  },
+  {
+    "part_number": "VLT-BAT-31",
+    "description": "Battery Group 31 AGM",
+    "fits_models": [
+      "VLT-DG500"
+    ],
+    "unit_price_usd": 240.0,
+    "stock_on_hand": 13,
+    "warehouse": "Columbus-Main"
+  }
+]

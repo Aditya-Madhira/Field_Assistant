@@ -1,0 +1,89 @@
+[
+  {
+    "tech_id": "T-001",
+    "name": "Allison Hill",
+    "home_base": "Pittsburgh",
+    "skills": [
+      "Power generation",
+      "HVAC & refrigeration",
+      "Rotating equipment"
+    ],
+    "certifications": [
+      "Boiler Operator License",
+      "NFPA 70E",
+      "Forklift Trainer"
+    ],
+    "years_experience": 5,
+    "role": "lead_technician",
+    "can_approve_work_orders": true
+  },
+  {
+    "tech_id": "T-002",
+    "name": "Noah Rhodes",
+    "home_base": "Columbus",
+    "skills": [
+      "HVAC & refrigeration",
+      "Rotating equipment"
+    ],
+    "certifications": [
+      "EPA 608 Universal",
+      "NFPA 70E"
+    ],
+    "years_experience": 12,
+    "role": "lead_technician",
+    "can_approve_work_orders": true
+  },
+  {
+    "tech_id": "T-003",
+    "name": "Angie Henderson",
+    "home_base": "Louisville",
+    "skills": [
+      "HVAC & refrigeration",
+      "Power generation"
+    ],
+    "certifications": [
+      "EPA 608 Universal",
+      "Boiler Operator License",
+      "Confined Space"
+    ],
+    "years_experience": 18,
+    "role": "technician",
+    "can_approve_work_orders": true
+  },
+  {
+    "tech_id": "T-004",
+    "name": "Daniel Wagner",
+    "home_base": "Pittsburgh",
+    "skills": [
+      "Rotating equipment",
+      "Power generation",
+      "HVAC & refrigeration"
+    ],
+    "certifications": [
+      "EPA 608 Universal",
+      "Confined Space",
+      "OSHA 30"
+    ],
+    "years_experience": 25,
+    "role": "technician",
+    "can_approve_work_orders": true
+  },
+  {
+    "tech_id": "SUP-001",
+    "name": "Cristian Santos",
+    "home_base": "Columbus",
+    "skills": [
+      "HVAC & refrigeration",
+      "Power generation",
+      "Rotating equipment"
+    ],
+    "certifications": [
+      "EPA 608 Universal",
+      "OSHA 30",
+      "NFPA 70E"
+    ],
+    "years_experience": 22,
+    "role": "supervisor",
+    "can_approve_work_orders": true
+  }
+]

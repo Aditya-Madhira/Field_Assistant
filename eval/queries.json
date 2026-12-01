@@ -1,0 +1,434 @@
+{
+  "_note": "Hand-written technician-style queries, deliberately paraphrased (not copied from the manuals). 'relevant' lists acceptable chunk ids.",
+  "text_queries": [
+    {
+      "q": "water pump is dripping constantly from where the shaft goes into the casing",
+      "relevant": [
+        "AQF-CP200#symptom-1"
+      ]
+    },
+    {
+      "q": "pump sounds like it has marbles or gravel inside on the inlet side",
+      "relevant": [
+        "AQF-CP200#symptom-2"
+      ]
+    },
+    {
+      "q": "pump bearing is too hot to keep my hand on it",
+      "relevant": [
+        "AQF-CP200#symptom-3"
+      ]
+    },
+    {
+      "q": "how often should I grease the pump bearings and how much",
+      "relevant": [
+        "AQF-CP200#pm"
+      ]
+    },
+    {
+      "q": "what is the part number for the pump seal kit",
+      "relevant": [
+        "AQF-CP200#parts",
+        "AQF-CP200#symptom-1"
+      ]
+    },
+    {
+      "q": "air compressor display says E01",
+      "relevant": [
+        "CMP-RS75#fault-E01"
+      ]
+    },
+    {
+      "q": "compressor running really hot and shut itself down on temperature",
+      "relevant": [
+        "CMP-RS75#fault-E01"
+      ]
+    },
+    {
+      "q": "getting oil coming out with the compressed air at the tools",
+      "relevant": [
+        "CMP-RS75#symptom-1"
+      ]
+    },
+    {
+      "q": "compressor keeps turning on and off every few seconds",
+      "relevant": [
+        "CMP-RS75#symptom-2"
+      ]
+    },
+    {
+      "q": "when do I change the separator element on the screw compressor",
+      "relevant": [
+        "CMP-RS75#pm",
+        "CMP-RS75#fault-E07"
+      ]
+    },
+    {
+      "q": "rooftop unit locked out on high head pressure",
+      "relevant": [
+        "CLM-RTU15#fault-HP1"
+      ]
+    },
+    {
+      "q": "RTU furnace won't light, tried three times then quit",
+      "relevant": [
+        "CLM-RTU15#fault-IGN3"
+      ]
+    },
+    {
+      "q": "water coming through the ceiling tiles under the AC unit on the roof",
+      "relevant": [
+        "CLM-RTU15#symptom-1"
+      ]
+    },
+    {
+      "q": "outdoor coil of the rooftop unit is covered in cottonwood fluff",
+      "relevant": [
+        "CLM-RTU15#symptom-2"
+      ]
+    },
+    {
+      "q": "loud squeal from the blower when the rooftop unit starts",
+      "relevant": [
+        "CLM-RTU15#symptom-3"
+      ]
+    },
+    {
+      "q": "generator shut down showing low oil pressure",
+      "relevant": [
+        "VLT-DG500#fault-SD-21"
+      ]
+    },
+    {
+      "q": "genset overheated and tripped on coolant temp",
+      "relevant": [
+        "VLT-DG500#fault-SD-34"
+      ]
+    },
+    {
+      "q": "standby generator would not crank up during the weekly test",
+      "relevant": [
+        "VLT-DG500#fault-FTS"
+      ]
+    },
+    {
+      "q": "diesel puddle under the generator skid",
+      "relevant": [
+        "VLT-DG500#symptom-1"
+      ]
+    },
+    {
+      "q": "generator puffing black smoke when it takes the building load",
+      "relevant": [
+        "VLT-DG500#symptom-2"
+      ]
+    },
+    {
+      "q": "how long should the load bank test run on the 500 kW generator",
+      "relevant": [
+        "VLT-DG500#pm"
+      ]
+    },
+    {
+      "q": "battery charger voltage range for the genset batteries",
+      "relevant": [
+        "VLT-DG500#fault-W-08"
+      ]
+    }
+  ],
+  "keyword_queries": [
+    {
+      "_note": "Exact identifiers technicians type or read off a display/label. No equipment named.",
+      "q": "SD-34",
+      "relevant": [
+        "VLT-DG500#fault-SD-34"
+      ]
+    },
+    {
+      "q": "what does IGN3 mean",
+      "relevant": [
+        "CLM-RTU15#fault-IGN3"
+      ]
+    },
+    {
+      "q": "code E07 on the screen",
+      "relevant": [
+        "CMP-RS75#fault-E07"
+      ]
+    },
+    {
+      "q": "HP1 lockout",
+      "relevant": [
+        "CLM-RTU15#fault-HP1"
+      ]
+    },
+    {
+      "q": "W-08 alarm",
+      "relevant": [
+        "VLT-DG500#fault-W-08"
+      ]
+    },
+    {
+      "q": "W12 warning came up",
+      "relevant": [
+        "CMP-RS75#fault-W12"
+      ]
+    },
+    {
+      "q": "is CMP-SEP-75 the right part",
+      "relevant": [
+        "CMP-RS75#parts",
+        "CMP-RS75#fault-E07",
+        "CMP-RS75#pm"
+      ]
+    },
+    {
+      "q": "price of AQF-BRG-6309",
+      "relevant": [
+        "AQF-CP200#parts",
+        "AQF-CP200#symptom-3"
+      ]
+    },
+    {
+      "q": "need a CLM-BLT-A48",
+      "relevant": [
+        "CLM-RTU15#parts",
+        "CLM-RTU15#symptom-3"
+      ]
+    },
+    {
+      "q": "VLT-BAT-31 battery",
+      "relevant": [
+        "VLT-DG500#parts"
+      ]
+    },
+    {
+      "q": "LP1 fault",
+      "relevant": [
+        "CLM-RTU15#fault-LP1"
+      ]
+    },
+    {
+      "q": "FTS",
+      "relevant": [
+        "VLT-DG500#fault-FTS"
+      ]
+    }
+  ],
+  "multimodal_templates": {
+    "_note": "Vague text paired with a photo. The answer depends on which equipment the photo shows. Missing model = template not used for it.",
+    "it's leaking, there's a puddle underneath": {
+      "AQF-CP200": "symptom-1",
+      "CMP-RS75": "symptom-1",
+      "CLM-RTU15": "symptom-1",
+      "VLT-DG500": "symptom-1"
+    },
+    "shut down because it got too hot": {
+      "AQF-CP200": "symptom-3",
+      "CMP-RS75": "fault-E01",
+      "CLM-RTU15": "fault-HP1",
+      "VLT-DG500": "fault-SD-34"
+    },
+    "what's the maintenance schedule for this": {
+      "AQF-CP200": "pm",
+      "CMP-RS75": "pm",
+      "CLM-RTU15": "pm",
+      "VLT-DG500": "pm"
+    },
+    "which spare parts fit this unit": {
+      "AQF-CP200": "parts",
+      "CMP-RS75": "parts",
+      "CLM-RTU15": "parts",
+      "VLT-DG500": "parts"
+    },
+    "what are the specs on this": {
+      "AQF-CP200": "overview",
+      "CMP-RS75": "overview",
+      "CLM-RTU15": "overview",
+      "VLT-DG500": "overview"
+    },
+    "making a weird squealing or rattling noise": {
+      "AQF-CP200": "symptom-2",
+      "CLM-RTU15": "symptom-3"
+    },
+    "it won't start": {
+      "VLT-DG500": "fault-FTS",
+      "CLM-RTU15": "fault-IGN3"
+    },
+    "black smoke coming out": {
+      "VLT-DG500": "symptom-2"
+    },
+    "oil getting into the air lines": {
+      "CMP-RS75": "symptom-1"
+    },
+    "low pressure, not pumping enough": {
+      "AQF-CP200": "symptom-4"
+    }
+  },
+  "ambiguous_queries": [
+    {
+      "_note": "No equipment named. Only resolvable with the photo.",
+      "q": "it's leaking, there's a puddle underneath",
+      "photo_of": "AQF-CP200",
+      "relevant": [
+        "AQF-CP200#symptom-1"
+      ]
+    },
+    {
+      "q": "it's leaking, there's a puddle underneath",
+      "photo_of": "VLT-DG500",
+      "relevant": [
+        "VLT-DG500#symptom-1"
+      ]
+    },
+    {
+      "q": "it's leaking, there's a puddle underneath",
+      "photo_of": "CLM-RTU15",
+      "relevant": [
+        "CLM-RTU15#symptom-1"
+      ]
+    },
+    {
+      "q": "it's leaking, there's a puddle underneath",
+      "photo_of": "CMP-RS75",
+      "relevant": [
+        "CMP-RS75#symptom-1"
+      ]
+    },
+    {
+      "q": "shut down because it got too hot",
+      "photo_of": "CMP-RS75",
+      "relevant": [
+        "CMP-RS75#fault-E01"
+      ]
+    },
+    {
+      "q": "shut down because it got too hot",
+      "photo_of": "VLT-DG500",
+      "relevant": [
+        "VLT-DG500#fault-SD-34"
+      ]
+    },
+    {
+      "q": "shut down because it got too hot",
+      "photo_of": "AQF-CP200",
+      "relevant": [
+        "AQF-CP200#symptom-3"
+      ]
+    },
+    {
+      "q": "what filters or consumables do I need to stock for this",
+      "photo_of": "CLM-RTU15",
+      "relevant": [
+        "CLM-RTU15#parts"
+      ]
+    },
+    {
+      "q": "what's the maintenance schedule for this unit",
+      "photo_of": "VLT-DG500",
+      "relevant": [
+        "VLT-DG500#pm"
+      ]
+    },
+    {
+      "q": "making a strange noise",
+      "photo_of": "AQF-CP200",
+      "relevant": [
+        "AQF-CP200#symptom-2"
+      ]
+    }
+  ],
+  "text_to_image_queries": [
+    {
+      "q": "a blue water pump with an electric motor in a mechanical room",
+      "relevant": "AQF-CP200"
+    },
+    {
+      "q": "a portable yellow air compressor on a trailer",
+      "relevant": "CMP-RS75"
+    },
+    {
+      "q": "air conditioning units on a building roof",
+      "relevant": "CLM-RTU15"
+    },
+    {
+      "q": "diesel generator sets in a warehouse",
+      "relevant": "VLT-DG500"
+    },
+    {
+      "q": "backup power equipment",
+      "relevant": "VLT-DG500"
+    },
+    {
+      "q": "HVAC condenser fans",
+      "relevant": "CLM-RTU15"
+    },
+    {
+      "q": "pump",
+      "relevant": "AQF-CP200"
+    },
+    {
+      "q": "compressed air machine",
+      "relevant": "CMP-RS75"
+    }
+  ],
+  "cross_source_queries": [
+    {
+      "_note": "Need manual section + matching voice note + right equipment photo together in the results.",
+      "q": "how did we fix oil getting into the air lines last time",
+      "photo": "CMP-RS75_1.jpg",
+      "manual": "CMP-RS75#symptom-1",
+      "voice": "VN-003",
+      "model": "CMP-RS75"
+    },
+    {
+      "q": "pump seal leaking, what did the tech do last time",
+      "photo": "AQF-CP200_2.jpg",
+      "manual": "AQF-CP200#symptom-1",
+      "voice": "VN-001",
+      "model": "AQF-CP200"
+    },
+    {
+      "q": "E01 tripping again",
+      "photo": "CMP-RS75_1.jpg",
+      "manual": "CMP-RS75#fault-E01",
+      "voice": "VN-004",
+      "model": "CMP-RS75"
+    },
+    {
+      "q": "water dripping through the ceiling below the roof unit",
+      "photo": null,
+      "manual": "CLM-RTU15#symptom-1",
+      "voice": "VN-005",
+      "model": "CLM-RTU15"
+    },
+    {
+      "q": "heater won't light, showing IGN3",
+      "photo": "CLM-RTU15_1.jpg",
+      "manual": "CLM-RTU15#fault-IGN3",
+      "voice": "VN-006",
+      "model": "CLM-RTU15"
+    },
+    {
+      "q": "genset didn't start during the weekly exercise",
+      "photo": "VLT-DG500_1.jpg",
+      "manual": "VLT-DG500#fault-FTS",
+      "voice": "VN-007",
+      "model": "VLT-DG500"
+    },
+    {
+      "q": "black smoke when the load comes on",
+      "photo": "VLT-DG500_2.jpg",
+      "manual": "VLT-DG500#symptom-2",
+      "voice": "VN-008",
+      "model": "VLT-DG500"
+    },
+    {
+      "q": "gravel noise at the pump inlet",
+      "photo": null,
+      "manual": "AQF-CP200#symptom-2",
+      "voice": "VN-002",
+      "model": "AQF-CP200"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# secrets: use .env.example as the template
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# generated at runtime (rebuild with: python scripts/build_index.py)
+index/
+logs/
+uploads/
+data/audio/
+data/submitted_work_orders.json
+eval/run.log
+
+# self-signed HTTPS certificate for phone testing (mobile/serve.py makes it on first run)
+mobile/certs/
+
+# editor / OS / local tooling
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# models/: split parts are committed; the joined files are rebuilt on first use
+models/*/model.safetensors
+models/*/model.bin
+models/**/*.tmp

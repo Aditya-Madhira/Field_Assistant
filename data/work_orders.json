@@ -1,0 +1,245 @@
+[
+  {
+    "wo_id": "WO-2025-00001",
+    "asset_id": "A-0001",
+    "site_id": "S-001",
+    "model_id": "AQF-CP200",
+    "title": "Low flow / pressure",
+    "issue_category": "FOULING",
+    "priority": "P3",
+    "status": "closed",
+    "reported_by": "Connie Lawrence",
+    "problem_description": "Low flow / pressure. Getting worse over the last week.",
+    "root_cause": "Worn impeller",
+    "resolution": "Bump-test rotation, check for air leaks on suction, inspect impeller.",
+    "parts_used": [
+      "AQF-SK-200"
+    ],
+    "labor_hours": 6.2,
+    "assigned_tech": "T-002",
+    "approved_by": "T-002",
+    "opened_at": "2025-04-09",
+    "closed_at": "2025-04-11",
+    "citations": [
+      "AQF-CP200#symptom-4"
+    ],
+    "voice_notes": [
+      "VN-001"
+    ]
+  },
+  {
+    "wo_id": "WO-2024-00002",
+    "asset_id": "A-0001",
+    "site_id": "S-001",
+    "model_id": "AQF-CP200",
+    "title": "Seal leaking steadily",
+    "issue_category": "LEAK_FLUID",
+    "priority": "P2",
+    "status": "closed",
+    "reported_by": "Abigail Shaffer",
+    "problem_description": "Seal leaking steadily. Reported by operator.",
+    "root_cause": "Shaft misalignment",
+    "resolution": "Isolate pump, drain casing, replace mechanical seal kit AQF-SK-200. Check alignment before restart.",
+    "parts_used": [
+      "AQF-SK-200",
+      "AQF-BRG-6309"
+    ],
+    "labor_hours": 3.4,
+    "assigned_tech": "T-002",
+    "approved_by": "T-002",
+    "opened_at": "2024-06-29",
+    "closed_at": "2024-07-01",
+    "citations": [
+      "AQF-CP200#symptom-1"
+    ]
+  },
+  {
+    "wo_id": "WO-2025-00003",
+    "asset_id": "A-0002",
+    "site_id": "S-001",
+    "model_id": "AQF-CP200",
+    "title": "Bearing housing hot to the touch",
+    "issue_category": "OVERHEAT",
+    "priority": "P2",
+    "status": "closed",
+    "reported_by": "Gina Moore",
+    "problem_description": "Bearing housing hot to the touch. Noticed during walk-through.",
+    "root_cause": "Misalignment",
+    "resolution": "Measure temperature; if > 200°F shut down. Replace bearings AQF-BRG-6309 and re-align coupling.",
+    "parts_used": [
+      "AQF-IMP-200-9"
+    ],
+    "labor_hours": 1.3,
+    "assigned_tech": "T-001",
+    "approved_by": "T-001",
+    "opened_at": "2025-06-04",
+    "closed_at": "2025-06-06",
+    "citations": [
+      "AQF-CP200#symptom-3"
+    ],
+    "voice_notes": [
+      "VN-002"
+    ]
+  },
+  {
+    "wo_id": "WO-2025-00004",
+    "asset_id": "A-0002",
+    "site_id": "S-001",
+    "model_id": "AQF-CP200",
+    "title": "Rattling / gravel-like noise at suction",
+    "issue_category": "ABNORMAL_NOISE",
+    "priority": "P2",
+    "status": "closed",
+    "reported_by": "Gabrielle Davis",
+    "problem_description": "Rattling / gravel-like noise at suction. Seen on morning inspection.",
+    "root_cause": "Cavitation from low suction pressure",
+    "resolution": "Verify suction valve fully open, clean strainer, confirm NPSH available exceeds 12 ft.",
+    "parts_used": [],
+    "labor_hours": 4.3,
+    "assigned_tech": "T-003",
+    "approved_by": "T-003",
+    "opened_at": "2025-09-08",
+    "closed_at": "2025-09-10",
+    "citations": [
+      "AQF-CP200#symptom-2"
+    ]
+  },
+  {
+    "wo_id": "WO-2024-00005",
+    "asset_id": "A-0003",
+    "site_id": "S-001",
+    "model_id": "CMP-RS75",
+    "title": "Oil carry-over into air lines",
+    "issue_category": "LEAK_FLUID",
+    "priority": "P2",
+    "status": "closed",
+    "reported_by": "Ryan Munoz",
+    "problem_description": "Oil carry-over into air lines. Reported by operator.",
+    "root_cause": "Overfilled oil",
+    "resolution": "Check oil level, clean scavenge orifice, replace separator.",
+    "parts_used": [
+      "CMP-AF-75",
+      "CMP-SEP-75"
+    ],
+    "labor_hours": 2.9,
+    "assigned_tech": "T-002",
+    "approved_by": "T-002",
+    "opened_at": "2024-06-19",
+    "closed_at": "2024-06-21",
+    "citations": [
+      "CMP-RS75#symptom-1"
+    ],
+    "voice_notes": [
+      "VN-003",
+      "VN-004"
+    ]
+  },
+  {
+    "wo_id": "WO-2026-00006",
+    "asset_id": "A-0004",
+    "site_id": "S-001",
+    "model_id": "CLM-RTU15",
+    "title": "Condenser coil matted with debris",
+    "issue_category": "FOULING",
+    "priority": "P2",
+    "status": "closed",
+    "reported_by": "Monica Herrera",
+    "problem_description": "Condenser coil matted with debris. Reported by operator.",
+    "root_cause": "Cottonwood / debris accumulation",
+    "resolution": "Clean coil inside-out with coil cleaner and low pressure water.",
+    "parts_used": [],
+    "labor_hours": 6.0,
+    "assigned_tech": "T-002",
+    "approved_by": "T-002",
+    "opened_at": "2026-08-05",
+    "closed_at": "2026-08-05",
+    "citations": [
+      "CLM-RTU15#symptom-2"
+    ],
+    "voice_notes": [
+      "VN-005"
+    ]
+  },
+  {
+    "wo_id": "WO-2024-00007",
+    "asset_id": "A-0005",
+    "site_id": "S-003",
+    "model_id": "VLT-DG500",
+    "title": "Fuel or oil leaking under skid",
+    "issue_category": "LEAK_FLUID",
+    "priority": "P2",
+    "status": "closed",
+    "reported_by": "Jamie Arnold",
+    "problem_description": "Fuel or oil leaking under skid. Reported by operator.",
+    "root_cause": "Failed gasket",
+    "resolution": "Contain spill with absorbent, identify source, tighten/replace. Report environmental release per site policy.",
+    "parts_used": [
+      "VLT-BAT-31",
+      "VLT-OF-500"
+    ],
+    "labor_hours": 7.5,
+    "assigned_tech": "T-002",
+    "approved_by": "T-002",
+    "opened_at": "2024-10-10",
+    "closed_at": "2024-10-11",
+    "citations": [
+      "VLT-DG500#symptom-1"
+    ],
+    "voice_notes": [
+      "VN-007",
+      "VN-008"
+    ]
+  },
+  {
+    "wo_id": "WO-2024-00008",
+    "asset_id": "A-0006",
+    "site_id": "S-003",
+    "model_id": "AQF-CP200",
+    "title": "Bearing housing hot to the touch",
+    "issue_category": "OVERHEAT",
+    "priority": "P2",
+    "status": "closed",
+    "reported_by": "Lisa Hensley",
+    "problem_description": "Bearing housing hot to the touch. Seen on morning inspection.",
+    "root_cause": "Misalignment",
+    "resolution": "Measure temperature; if > 200°F shut down. Replace bearings AQF-BRG-6309 and re-align coupling.",
+    "parts_used": [
+      "AQF-CPL-30",
+      "AQF-SK-200"
+    ],
+    "labor_hours": 2.4,
+    "assigned_tech": "T-003",
+    "approved_by": "T-003",
+    "opened_at": "2024-11-27",
+    "closed_at": "2024-11-29",
+    "citations": [
+      "AQF-CP200#symptom-3"
+    ]
+  },
+  {
+    "wo_id": "WO-2025-00009",
+    "asset_id": "A-0007",
+    "site_id": "S-003",
+    "model_id": "CLM-RTU15",
+    "title": "IGN3: Ignition failure, 3 attempts",
+    "issue_category": "FAULT_CODE",
+    "priority": "P2",
+    "status": "closed",
+    "reported_by": "Michele Williams",
+    "problem_description": "Controller showing IGN3 (ignition failure, 3 attempts). Unit tripped overnight.",
+    "root_cause": "Faulty igniter",
+    "resolution": "Verify gas supply, clean flame sensor with fine emery cloth, test igniter resistance.",
+    "parts_used": [],
+    "labor_hours": 5.8,
+    "assigned_tech": "T-002",
+    "approved_by": "T-002",
+    "opened_at": "2025-12-16",
+    "closed_at": "2025-12-16",
+    "citations": [
+      "CLM-RTU15#fault-IGN3"
+    ],
+    "voice_notes": [
+      "VN-006"
+    ]
+  }
+]

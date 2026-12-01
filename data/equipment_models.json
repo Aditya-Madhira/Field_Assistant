@@ -1,0 +1,415 @@
+[
+  {
+    "model_id": "AQF-CP200",
+    "type": "centrifugal_pump",
+    "type_name": "Centrifugal Pump",
+    "category": "Rotating equipment",
+    "manufacturer": "AquaForce Pumps",
+    "model_name": "AquaForce CP-200 End-Suction Pump",
+    "specs": {
+      "flow_gpm": 450,
+      "head_ft": 160,
+      "motor_hp": 30,
+      "speed_rpm": 3550,
+      "seal": "single mechanical seal",
+      "casing": "ductile iron",
+      "max_temp_f": 225
+    },
+    "pm_schedule": [
+      {
+        "interval": "Weekly",
+        "task": "Inspect mechanical seal area for leakage; small weep (<5 drops/min) acceptable."
+      },
+      {
+        "interval": "Monthly",
+        "task": "Check bearing temperature (should be < 180°F) and vibration (< 0.3 in/s RMS)."
+      },
+      {
+        "interval": "Quarterly",
+        "task": "Grease motor and pump bearings with 2 shots NLGI #2 lithium-complex grease; do not over-grease."
+      },
+      {
+        "interval": "Annually",
+        "task": "Check coupling alignment (< 0.002 in offset), inspect impeller wear ring clearance."
+      }
+    ],
+    "fault_codes": [],
+    "symptoms": [
+      {
+        "symptom": "Seal leaking steadily",
+        "issue_category": "LEAK_FLUID",
+        "likely_causes": [
+          "Worn mechanical seal faces",
+          "Dry running damaged seal",
+          "Shaft misalignment"
+        ],
+        "action": "Isolate pump, drain casing, replace mechanical seal kit AQF-SK-200. Check alignment before restart."
+      },
+      {
+        "symptom": "Rattling / gravel-like noise at suction",
+        "issue_category": "ABNORMAL_NOISE",
+        "likely_causes": [
+          "Cavitation from low suction pressure",
+          "Clogged suction strainer",
+          "Partially closed suction valve"
+        ],
+        "action": "Verify suction valve fully open, clean strainer, confirm NPSH available exceeds 12 ft."
+      },
+      {
+        "symptom": "Bearing housing hot to the touch",
+        "issue_category": "OVERHEAT",
+        "likely_causes": [
+          "Over-greasing",
+          "Bearing failure",
+          "Misalignment"
+        ],
+        "action": "Measure temperature; if > 200°F shut down. Replace bearings AQF-BRG-6309 and re-align coupling."
+      },
+      {
+        "symptom": "Low flow / pressure",
+        "issue_category": "FOULING",
+        "likely_causes": [
+          "Worn impeller",
+          "Air entrainment",
+          "Wrong rotation after motor work"
+        ],
+        "action": "Bump-test rotation, check for air leaks on suction, inspect impeller."
+      }
+    ],
+    "parts": [
+      "AQF-SK-200",
+      "AQF-BRG-6309",
+      "AQF-IMP-200-9",
+      "AQF-CPL-30"
+    ],
+    "manual": "manuals/AQF-CP200.md"
+  },
+  {
+    "model_id": "CMP-RS75",
+    "type": "air_compressor",
+    "type_name": "Rotary Screw Air Compressor",
+    "category": "Rotating equipment",
+    "manufacturer": "Compressa Air Systems",
+    "model_name": "Compressa RS-75 Rotary Screw Compressor",
+    "specs": {
+      "motor_hp": 75,
+      "capacity_cfm": 320,
+      "max_pressure_psi": 125,
+      "cooling": "air-cooled",
+      "oil": "synthetic PAO",
+      "controller": "AirSmart 3"
+    },
+    "pm_schedule": [
+      {
+        "interval": "Daily",
+        "task": "Drain condensate from receiver and check oil level in sight glass."
+      },
+      {
+        "interval": "Every 2,000 h",
+        "task": "Replace air filter CMP-AF-75 and inspect separator differential pressure."
+      },
+      {
+        "interval": "Every 4,000 h",
+        "task": "Replace oil filter CMP-OF-75 and oil (8 gal synthetic)."
+      },
+      {
+        "interval": "Every 8,000 h",
+        "task": "Replace oil separator element CMP-SEP-75."
+      }
+    ],
+    "fault_codes": [
+      {
+        "code": "E01",
+        "description": "High discharge temperature (> 230°F)",
+        "likely_causes": [
+          "Low oil level",
+          "Blocked cooler",
+          "Failed thermal valve"
+        ],
+        "action": "Check oil level, clean cooler fins, test thermal valve."
+      },
+      {
+        "code": "E04",
+        "description": "Motor overload trip",
+        "likely_causes": [
+          "Low supply voltage",
+          "Seized airend",
+          "Loose terminals"
+        ],
+        "action": "Measure voltage on all 3 phases, check terminals, rotate airend by hand (LOTO)."
+      },
+      {
+        "code": "E07",
+        "description": "Separator differential pressure high (> 15 psi)",
+        "likely_causes": [
+          "Clogged separator element"
+        ],
+        "action": "Replace separator element CMP-SEP-75."
+      },
+      {
+        "code": "W12",
+        "description": "Service interval due",
+        "likely_causes": [
+          "Run-hour counter reached maintenance interval"
+        ],
+        "action": "Perform scheduled service and reset counter from Service menu."
+      }
+    ],
+    "symptoms": [
+      {
+        "symptom": "Oil carry-over into air lines",
+        "issue_category": "LEAK_FLUID",
+        "likely_causes": [
+          "Failed separator",
+          "Overfilled oil",
+          "Blocked scavenge line"
+        ],
+        "action": "Check oil level, clean scavenge orifice, replace separator."
+      },
+      {
+        "symptom": "Compressor short-cycling",
+        "issue_category": "OPERATIONAL",
+        "likely_causes": [
+          "Undersized receiver",
+          "Pressure band too narrow",
+          "Air leaks"
+        ],
+        "action": "Widen load/unload band to 10 psi, perform leak survey."
+      }
+    ],
+    "parts": [
+      "CMP-AF-75",
+      "CMP-OF-75",
+      "CMP-SEP-75",
+      "CMP-OIL-8G"
+    ],
+    "manual": "manuals/CMP-RS75.md"
+  },
+  {
+    "model_id": "CLM-RTU15",
+    "type": "rooftop_hvac",
+    "type_name": "Rooftop HVAC Unit",
+    "category": "HVAC & refrigeration",
+    "manufacturer": "ClimaTek",
+    "model_name": "ClimaTek RTU-15 Packaged Rooftop Unit",
+    "specs": {
+      "cooling_tons": 15,
+      "heating": "natural gas 250 MBH",
+      "refrigerant": "R-454B",
+      "voltage": "460V/3ph",
+      "economizer": true,
+      "controller": "ClimaLink"
+    },
+    "pm_schedule": [
+      {
+        "interval": "Monthly",
+        "task": "Replace or inspect filters (4 x 20x25x2 MERV 8)."
+      },
+      {
+        "interval": "Quarterly",
+        "task": "Inspect belts, clean condensate drain and trap, check economizer damper operation."
+      },
+      {
+        "interval": "Semi-annually",
+        "task": "Clean condenser coil with low-pressure water from inside out; check refrigerant pressures and superheat."
+      },
+      {
+        "interval": "Annually",
+        "task": "Inspect heat exchanger for cracks, test flame sensor, verify CO in flue < 100 ppm."
+      }
+    ],
+    "fault_codes": [
+      {
+        "code": "HP1",
+        "description": "High refrigerant pressure lockout",
+        "likely_causes": [
+          "Dirty condenser coil",
+          "Failed condenser fan motor",
+          "Overcharge"
+        ],
+        "action": "Clean coil, verify all condenser fans run, check charge."
+      },
+      {
+        "code": "LP1",
+        "description": "Low refrigerant pressure lockout",
+        "likely_causes": [
+          "Refrigerant leak",
+          "Frozen evaporator",
+          "Dirty filters"
+        ],
+        "action": "Check filters and airflow; leak-check with electronic detector. Refrigerant work requires certified tech."
+      },
+      {
+        "code": "IGN3",
+        "description": "Ignition failure, 3 attempts",
+        "likely_causes": [
+          "Dirty flame sensor",
+          "Gas valve closed",
+          "Faulty igniter"
+        ],
+        "action": "Verify gas supply, clean flame sensor with fine emery cloth, test igniter resistance."
+      }
+    ],
+    "symptoms": [
+      {
+        "symptom": "Water dripping from unit / ceiling below",
+        "issue_category": "LEAK_FLUID",
+        "likely_causes": [
+          "Clogged condensate drain",
+          "Cracked drain pan"
+        ],
+        "action": "Clear drain line and trap, inspect drain pan."
+      },
+      {
+        "symptom": "Condenser coil matted with debris",
+        "issue_category": "FOULING",
+        "likely_causes": [
+          "Cottonwood / debris accumulation"
+        ],
+        "action": "Clean coil inside-out with coil cleaner and low pressure water."
+      },
+      {
+        "symptom": "Belt squealing on startup",
+        "issue_category": "BELT_WEAR",
+        "likely_causes": [
+          "Loose or glazed blower belt"
+        ],
+        "action": "Replace belt CLM-BLT-A48 and set tension to 1/2 in deflection."
+      }
+    ],
+    "parts": [
+      "CLM-FLT-2025",
+      "CLM-BLT-A48",
+      "CLM-FS-01",
+      "CLM-CFM-1HP"
+    ],
+    "manual": "manuals/CLM-RTU15.md"
+  },
+  {
+    "model_id": "VLT-DG500",
+    "type": "diesel_generator",
+    "type_name": "Diesel Standby Generator",
+    "category": "Power generation",
+    "manufacturer": "Voltrion Power",
+    "model_name": "Voltrion DG-500 Diesel Standby Generator",
+    "specs": {
+      "rating_kw": 500,
+      "voltage": "480V/3ph",
+      "fuel": "ULSD diesel",
+      "tank_gal": 1200,
+      "transfer_switch": "ATS 800A",
+      "controller": "PowerSense 7"
+    },
+    "pm_schedule": [
+      {
+        "interval": "Weekly",
+        "task": "Exercise generator under no load for 30 min; check for leaks and alarms."
+      },
+      {
+        "interval": "Monthly",
+        "task": "Check coolant level, battery voltage (> 12.6 V rested), block heater operation."
+      },
+      {
+        "interval": "Annually",
+        "task": "Change oil and filters, fuel filters, test coolant freeze point, load bank test at 75% for 2 h."
+      }
+    ],
+    "fault_codes": [
+      {
+        "code": "SD-21",
+        "description": "Low oil pressure shutdown",
+        "likely_causes": [
+          "Low oil level",
+          "Failed oil pressure sender",
+          "Oil pump wear"
+        ],
+        "action": "Check oil level; verify with mechanical gauge before replacing sender."
+      },
+      {
+        "code": "SD-34",
+        "description": "High coolant temperature shutdown",
+        "likely_causes": [
+          "Low coolant",
+          "Radiator blocked",
+          "Failed thermostat"
+        ],
+        "action": "Allow to cool before opening cap. Check level, clean radiator."
+      },
+      {
+        "code": "W-08",
+        "description": "Low battery voltage",
+        "likely_causes": [
+          "Failed charger",
+          "Aged batteries"
+        ],
+        "action": "Check charger output (13.5–14.2 V), load-test batteries."
+      },
+      {
+        "code": "FTS",
+        "description": "Fail to start",
+        "likely_causes": [
+          "Fuel starvation",
+          "Air in fuel system",
+          "Weak batteries"
+        ],
+        "action": "Check fuel level, bleed fuel system, test batteries."
+      }
+    ],
+    "symptoms": [
+      {
+        "symptom": "Fuel or oil leaking under skid",
+        "issue_category": "LEAK_FLUID",
+        "likely_causes": [
+          "Loose fitting",
+          "Failed gasket"
+        ],
+        "action": "Contain spill with absorbent, identify source, tighten/replace. Report environmental release per site policy."
+      },
+      {
+        "symptom": "Black smoke under load",
+        "issue_category": "OVERHEAT",
+        "likely_causes": [
+          "Clogged air filter",
+          "Injector issue",
+          "Overload"
+        ],
+        "action": "Check air filter restriction indicator, verify load < rating."
+      },
+      {
+        "symptom": "Wet stacking (oily exhaust residue)",
+        "issue_category": "FOULING",
+        "likely_causes": [
+          "Prolonged light-load running"
+        ],
+        "action": "Schedule load bank test at 75% load."
+      }
+    ],
+    "parts": [
+      "VLT-OF-500",
+      "VLT-FF-500",
+      "VLT-AF-500",
+      "VLT-BAT-31"
+    ],
+    "manual": "manuals/VLT-DG500.md"
+  },
+  {
+    "model_id": "LG-DUAL-INVERTER-AC",
+    "type": "air_conditioner",
+    "type_name": "Air Conditioner",
+    "category": "User added",
+    "manufacturer": "LG",
+    "model_name": "LG Dual Inverter AC",
+    "specs": {},
+    "pm_schedule": [],
+    "fault_codes": [],
+    "symptoms": [],
+    "parts": [],
+    "image_queries": [
+      "air conditioner"
+    ],
+    "manual": null,
+    "source": "user_upload",
+    "added_by": "T-005",
+    "added_at": "2026-11-30T21:58:45"
+  }
+]

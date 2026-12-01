@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Field Service Assistant</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/static/icon.svg">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">🛠️ <span>Field Assist</span></div>
+    <div class="top-actions">
+      <button id="nav-add" class="who" hidden>＋ Equipment</button>
+      <button id="who" class="who" hidden></button>
+    </div>
+  </header>
+  <div id="offline" class="banner" hidden>You're offline. Reports are saved on this phone and sent when you're back online.</div>
+  <div id="outbox" class="banner info" hidden></div>
+
+  <!-- sign in -->
+  <section id="v-login" class="view" hidden>
+    <h1>Sign in</h1>
+    <p class="muted">Demo sign-in: pick your technician profile.</p>
+    <select id="tech-select" class="input"></select>
+    <button id="login-btn" class="btn primary block">Continue</button>
+  </section>
+
+  <!-- new report -->
+  <section id="v-report" class="view" hidden>
+    <h1>Report an issue</h1>
+
+    <div class="capture">
+      <button id="photo-btn" class="tile"><span class="ico">📷</span>Take photo</button>
+      <button id="voice-btn" class="tile"><span class="ico">🎙️</span><span id="voice-label">Record voice</span></button>
+    </div>
+    <input id="photo-input" type="file" accept="image/*" capture="environment" hidden>
+    <input id="gallery-input" type="file" accept="image/*" hidden>
+    <input id="audio-input" type="file" accept="audio/*" capture hidden>
+    <button id="gallery-btn" class="link">or choose a photo from the gallery</button>
+
+    <div id="photo-preview" class="photo" hidden>
+      <img id="photo-img" alt="Attached photo">
+      <button id="photo-remove" class="chip-btn">Remove</button>
+    </div>
+
+    <div id="rec" class="rec" hidden><span class="dot"></span><span id="rec-time">0:00</span> Recording… tap to stop</div>
+
+    <label class="lbl" for="transcript">Voice transcript <span class="muted">(check and fix)</span></label>
+    <textarea id="transcript" class="input" rows="2" placeholder="Appears after you record"></textarea>
+
+    <label class="lbl" for="desc">Describe the problem</label>
+    <textarea id="desc" class="input" rows="3" placeholder="e.g. compressor shows E01 and shut down"></textarea>
+
+    <div class="sticky">
+      <button id="send-btn" class="btn primary block" disabled>Send to assistant</button>
+    </div>
+  </section>
+
+  <!-- conversation / progress / draft -->
+  <section id="v-run" class="view" hidden>
+    <div id="thread" class="thread"></div>
+    <div id="draft"></div>
+    <div id="answer-bar" class="answer-bar" hidden>
+      <input id="answer" class="input" placeholder="Answer the assistant…" enterkeyhint="send">
+      <button id="answer-mic" class="icon-btn" title="Answer by voice">🎙️</button>
+      <button id="answer-send" class="btn primary">Send</button>
+    </div>
+    <div id="decide" class="sticky" hidden>
+      <button id="approve" class="btn primary block">✅ Approve &amp; submit</button>
+      <button id="revise" class="btn block">↩️ Request changes</button>
+    </div>
+  </section>
+
+  <!-- add equipment / knowledge -->
+  <section id="v-add" class="view" hidden>
+    <h1>Add equipment</h1>
+    <p class="muted">Description, photo, voice note: any one of them or all three. It's searchable straight away.</p>
+    <div class="seg">
+      <button id="add-new" class="seg-btn on">New product</button>
+      <button id="add-existing" class="seg-btn">Existing product</button>
+    </div>
+    <div id="add-new-fields">
+      <label class="lbl" for="add-name">Product name *</label>
+      <input id="add-name" class="input" placeholder="e.g. ConveyPro BC-900 Belt Conveyor" maxlength="80">
+      <label class="lbl" for="add-type">Equipment type</label>
+      <input id="add-type" class="input" placeholder="e.g. Belt Conveyor" maxlength="60">
+      <label class="lbl" for="add-mfr">Manufacturer</label>
+      <input id="add-mfr" class="input" placeholder="optional" maxlength="60">
+    </div>
+    <div id="add-existing-fields" hidden>
+      <label class="lbl" for="add-model">Product</label>
+      <select id="add-model" class="input"></select>
+    </div>
+
+    <div class="capture" style="margin-top:16px">
+      <button id="add-photo-btn" class="tile"><span class="ico">📷</span>Photo</button>
+      <button id="add-voice-btn" class="tile"><span class="ico">🎙️</span><span id="add-voice-label">Voice note</span></button>
+    </div>
+    <input id="add-photo-input" type="file" accept="image/*" capture="environment" hidden>
+    <button id="add-gallery-btn" class="link">or choose a photo from the gallery</button>
+    <input id="add-gallery-input" type="file" accept="image/*" hidden>
+    <div id="add-photo-preview" class="photo" hidden>
+      <img id="add-photo-img" alt="Equipment photo">
+      <button id="add-photo-remove" class="chip-btn">Remove</button>
+    </div>
+    <div id="add-rec" class="rec" hidden><span class="dot"></span><span id="add-rec-time">0:00</span> Recording… tap to stop</div>
+    <label class="lbl" for="add-transcript">Voice note transcript <span class="muted">(check and fix)</span></label>
+    <textarea id="add-transcript" class="input" rows="2" placeholder="Appears after you record"></textarea>
+
+    <label class="lbl" for="add-desc">Description / instructions</label>
+    <textarea id="add-desc" class="input" rows="5" maxlength="8000"
+      placeholder="What it is, common faults and fault codes, and how to fix them…"></textarea>
+    <div id="add-result"></div>
+    <div class="sticky">
+      <button id="add-save" class="btn primary block" disabled>Save to knowledge base</button>
+      <button id="add-cancel" class="btn block">Back to reports</button>
+    </div>
+  </section>
+
+  <!-- evidence sheet -->
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-body">
+      <button id="sheet-close" class="chip-btn right">Close</button>
+      <div id="sheet-content"></div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

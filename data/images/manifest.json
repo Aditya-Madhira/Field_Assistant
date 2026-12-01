@@ -1,0 +1,134 @@
+[
+  {
+    "image_id": "IMG-AQF-CP200-1",
+    "model_id": "AQF-CP200",
+    "file": "images/AQF-CP200_1.jpg",
+    "title": "Reference photo of AquaForce CP-200 End-Suction Pump",
+    "size": [
+      960,
+      640
+    ]
+  },
+  {
+    "image_id": "IMG-AQF-CP200-2",
+    "model_id": "AQF-CP200",
+    "file": "images/AQF-CP200_2.jpg",
+    "title": "Reference photo of AquaForce CP-200 End-Suction Pump",
+    "size": [
+      960,
+      640
+    ]
+  },
+  {
+    "image_id": "IMG-AQF-CP200-3",
+    "model_id": "AQF-CP200",
+    "file": "images/AQF-CP200_3.jpg",
+    "title": "Reference photo of AquaForce CP-200 End-Suction Pump",
+    "size": [
+      960,
+      720
+    ]
+  },
+  {
+    "image_id": "IMG-CMP-RS75-1",
+    "model_id": "CMP-RS75",
+    "file": "images/CMP-RS75_1.jpg",
+    "title": "Reference photo of Compressa RS-75 Rotary Screw Compressor",
+    "size": [
+      960,
+      643
+    ]
+  },
+  {
+    "image_id": "IMG-CMP-RS75-2",
+    "model_id": "CMP-RS75",
+    "file": "images/CMP-RS75_2.jpg",
+    "title": "Reference photo of Compressa RS-75 Rotary Screw Compressor",
+    "size": [
+      960,
+      720
+    ]
+  },
+  {
+    "image_id": "IMG-CMP-RS75-3",
+    "model_id": "CMP-RS75",
+    "file": "images/CMP-RS75_3.jpg",
+    "title": "Reference photo of Compressa RS-75 Rotary Screw Compressor",
+    "size": [
+      960,
+      720
+    ]
+  },
+  {
+    "image_id": "IMG-CLM-RTU15-1",
+    "model_id": "CLM-RTU15",
+    "file": "images/CLM-RTU15_1.jpg",
+    "title": "Reference photo of ClimaTek RTU-15 Packaged Rooftop Unit",
+    "size": [
+      960,
+      720
+    ]
+  },
+  {
+    "image_id": "IMG-CLM-RTU15-2",
+    "model_id": "CLM-RTU15",
+    "file": "images/CLM-RTU15_2.jpg",
+    "title": "Reference photo of ClimaTek RTU-15 Packaged Rooftop Unit",
+    "size": [
+      960,
+      720
+    ]
+  },
+  {
+    "image_id": "IMG-CLM-RTU15-3",
+    "model_id": "CLM-RTU15",
+    "file": "images/CLM-RTU15_3.jpg",
+    "title": "Reference photo of ClimaTek RTU-15 Packaged Rooftop Unit",
+    "size": [
+      960,
+      960
+    ]
+  },
+  {
+    "image_id": "IMG-VLT-DG500-1",
+    "model_id": "VLT-DG500",
+    "file": "images/VLT-DG500_1.jpg",
+    "title": "Reference photo of Voltrion DG-500 Diesel Standby Generator",
+    "size": [
+      960,
+      720
+    ]
+  },
+  {
+    "image_id": "IMG-VLT-DG500-2",
+    "model_id": "VLT-DG500",
+    "file": "images/VLT-DG500_2.jpg",
+    "title": "Reference photo of Voltrion DG-500 Diesel Standby Generator",
+    "size": [
+      960,
+      721
+    ]
+  },
+  {
+    "image_id": "IMG-VLT-DG500-3",
+    "model_id": "VLT-DG500",
+    "file": "images/VLT-DG500_3.jpg",
+    "title": "Reference photo of Voltrion DG-500 Diesel Standby Generator",
+    "size": [
+      960,
+      773
+    ]
+  },
+  {
+    "image_id": "IMG-LG-DUAL-INVERTER-AC-1",
+    "model_id": "LG-DUAL-INVERTER-AC",
+    "file": "images/LG-DUAL-INVERTER-AC_1.jpg",
+    "title": "Reference photo of LG Dual Inverter AC",
+    "size": [
+      447,
+      447
+    ],
+    "source": "user_upload",
+    "added_at": "2026-11-30T21:58:45"
+  }
+]

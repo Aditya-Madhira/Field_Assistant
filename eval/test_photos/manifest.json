@@ -1,0 +1,42 @@
+[
+  {
+    "file": "AQF-CP200_1.jpg",
+    "expected_model": "AQF-CP200"
+  },
+  {
+    "file": "AQF-CP200_2.jpg",
+    "expected_model": "AQF-CP200"
+  },
+  {
+    "file": "CMP-RS75_1.jpg",
+    "expected_model": "CMP-RS75"
+  },
+  {
+    "file": "CMP-RS75_2.jpg",
+    "expected_model": "CMP-RS75"
+  },
+  {
+    "file": "CLM-RTU15_1.jpg",
+    "expected_model": "CLM-RTU15"
+  },
+  {
+    "file": "CLM-RTU15_2.jpg",
+    "expected_model": "CLM-RTU15"
+  },
+  {
+    "file": "VLT-DG500_1.jpg",
+    "expected_model": "VLT-DG500"
+  },
+  {
+    "file": "VLT-DG500_2.jpg",
+    "expected_model": "VLT-DG500"
+  },
+  {
+    "file": "NONE_1.jpg",
+    "expected_model": null
+  },
+  {
+    "file": "NONE_2.jpg",
+    "expected_model": null
+  }
+]

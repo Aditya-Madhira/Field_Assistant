@@ -1,0 +1,25 @@
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "type"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#2F5BEA"
+backgroundColor = "#F6F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+borderColor = "#E3E7EF"
+showWidgetBorder = true
+baseRadius = "0.6rem"
+font = "sans-serif"
+codeFont = "monospace"
+baseFontSize = 15
+
+[theme.sidebar]
+backgroundColor = "#0E1729"
+secondaryBackgroundColor = "#17223A"
+textColor = "#CBD5E1"
+borderColor = "#24304A"

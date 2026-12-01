@@ -1,0 +1,23 @@
+{
+  "company_id": "NFS",
+  "name": "Northwind Field Services",
+  "tagline": "Keeping industrial sites running, 24/7.",
+  "hq": {
+    "city": "Columbus",
+    "state": "OH",
+    "country": "US"
+  },
+  "founded": 2009,
+  "employees": 340,
+  "service_lines": [
+    "Rotating equipment",
+    "HVAC & refrigeration",
+    "Power generation",
+    "Material handling",
+    "Steam & boilers",
+    "Drives & controls"
+  ],
+  "service_platform": "NorthwindOps (fictional CMMS / work-order system)",
+  "dispatch_phone": "+1-555-0100",
+  "disclaimer": "Fictional company created for a demo. All data is synthetic."
+}

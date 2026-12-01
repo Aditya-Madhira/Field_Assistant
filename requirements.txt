@@ -1,0 +1,35 @@
+# Install torch first (CPU build is enough):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# then:
+#   pip install -r requirements.txt
+
+# ---- models & retrieval
+torch
+transformers
+sentence-transformers
+sentencepiece
+protobuf
+qdrant-client
+rank_bm25
+numpy
+pillow
+
+# ---- speech (local Whisper)
+faster-whisper
+av<16  # faster-whisper passes metadata_errors, removed in PyAV 16
+
+# ---- LLM + service-platform integration
+anthropic>=2.0
+mcp>=2.3  # Model Context Protocol: service-platform server (mcp_server/) and the agent's client
+python-dotenv
+# ollama   # only if LLM_PROVIDER=ollama
+
+# ---- UIs and API
+streamlit>=1.50
+fastapi
+uvicorn[standard]
+python-multipart
+cryptography  # self-signed HTTPS cert for phone testing
+
+# ---- data generation scripts (only needed to regenerate data/)
+faker
