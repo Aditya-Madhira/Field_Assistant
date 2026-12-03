@@ -12,6 +12,7 @@ LOCAL = {
     "google/siglip-base-patch16-224": "siglip-base-patch16-224",
     "cross-encoder/ms-marco-MiniLM-L6-v2": "ms-marco-MiniLM-L6-v2",
     "small.en": "faster-whisper-small.en",  # faster-whisper model name
+    "google/embeddinggemma-2": "embeddinggemma-2",
 }
 
 
